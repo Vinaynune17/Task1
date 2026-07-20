@@ -10,7 +10,8 @@ Accepts user input through the command line.
 Uses conditional statements to determine the selected operation.
 Displays the calculated result.
 Handles invalid operations and division by zero appropriately.
-Learning Outcomes
+
+Learning Outcomes:
 Understanding Python syntax.
 Working with user input and output.
 Using variables and data types.
